@@ -1,0 +1,179 @@
+/*CLASES*/
+
+.caja{ /* el punto significa la clase y después el nombre la clase */
+    background-color: cyan;
+    min-width: 500px;
+    height: 600px;
+}
+.caja-adentro{
+    background-color: black;
+    width: 100%; /* es más recomendable usarlo con porcentajes */
+    height: 300px;
+}
+
+/*Ejemplo de listas con fuente de letra*/
+ul, ol{
+    font-size: 40px;
+}
+
+/*Ejemplo de lista desordenada con imagen en la parte del punto*/
+ul {
+    list-style-image: url('https://img.icons8.com/?size=16&id=121551&format=png&color=000000');
+}
+
+/*Ejemplo de lista ordenada con imagen en la parte del punto*/
+ol {
+    list-style: square inside  url('https://img.icons8.com/?size=16&id=121551&format=png&color=000000');
+}
+
+/*Ejemplo de imagen*/
+.imagen {
+    width: 700px;
+    height: 500px;
+    opacity: 0.8;
+}
+
+/*Ejemplo de borde*/
+.caja-borde {
+    background-color: green;
+    width: 400px;
+    height: 200px;
+    /*borde*/
+    border: darkblue 20px solid;
+    /*redondear bordes*/
+    border-radius: 30px;
+}
+
+/*Ejemplo de título*/
+.titulo {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    color: purple;
+    text-align: center;
+    font-weight: bold;
+}
+
+/*ID*/
+
+/*El símbolo de numeral (#) indica que es un id y después va el nombre del id*/
+/*también se pueden usar en javaScript para identificar elementos únicos en el DOM*/
+
+/*Ejemplo de título con id*/
+#titulo {
+    color: seagreen;
+}
+
+div p {
+    font-size: 20px;
+    color: brown;
+}
+
+/*
+div .parrafo { /*selecciona los elementos con clase parrafo dentro de un div*/
+/*    font-size: 25px;
+/*    color: orange;} */
+
+/*Ejemplo de selección de elementos hijos directos*/
+section > .parrafo { /*selecciona los elementos con clase parrafo que son hijos directos de un div*/
+    font-size: 40px;
+    color: darkblue;
+}
+
+h2 + h3 { /*selecciona el h3 que está inmediatamente después de un h2*/
+    font-size: 25px;
+    color: greenyellow;
+}
+
+h3 ~ h1 { /*selecciona todos los h1 que están después de un h3*/
+    text-decoration: underline;
+}
+
+.contenedor-pseudoclasses { /*Ejemplo de pseudoclases*/
+    font-size: 50px;
+}
+a:link { /*estilo para enlaces no visitados*/
+    color: darkgreen;
+}
+
+a:visited { /*estilo para enlaces visitados*/
+    color: purple;
+}
+
+a:hover { /*estilo para enlaces cuando el cursor está encima*/
+    color: orange;
+}
+
+a:active { /*estilo para enlaces cuando se está haciendo clic*/
+    color: red;
+}
+
+.estructural { 
+    font-size: 30px;
+    color: burlywood;
+    list-style: none;
+}
+
+.estructural li:first-child { /*selecciona el primer elemento hijo li dentro de un elemento con clase estructural*/
+    color: darkred;
+}
+
+.estructural li:last-child { /*selecciona el último elemento hijo li dentro de un elemento con clase estructural*/
+    color: darkblue;
+}
+
+.estructural li:nth-child(4) { /*selecciona el cuarto elemento hijo li dentro de un elemento con clase estructural*/
+    color: darkgreen;
+}
+
+/*.estructural li:nth-child(odd) { /*selecciona los elementos hijos li en posiciones impares dentro de un elemento con clase estructural
+    background-color: lightgray;
+}
+*/
+
+.pseudo-elemento::first-line { /*selecciona la primera línea de un elemento con clase pseudo-elemento*/
+    font-size: 80px;
+    color: black;
+}
+
+.pseudo-elemento::before { /*inserta contenido antes del contenido de un elemento con clase pseudo-elemento*/
+    content: url('https://img.icons8.com/?size=16&id=121551&format=png&color=000000');
+}
+
+.pseudo-elemento::after { /*inserta contenido después del contenido de un elemento con clase pseudo-elemento*/
+    content: url('https://img.icons8.com/?size=16&id=121551&format=png&color=000000');
+}
+
+.unidades { /*Ejemplo de uso de unidades de medida*/
+    background-color: lightpink;
+    font-size: 40px;
+    width: 500px;
+}
+
+.unidad-pixel {
+    background-color: lightcoral;
+    width: 200px; 
+}
+
+.unidad-em {
+    background-color: lightseagreen;
+    width: 6em; /*2 veces el tamaño de la fuente del elemento padre*/
+}
+
+.unidad-rem {
+    background-color: lightsteelblue;
+    width: 8rem; 
+}
+
+.unidad-vw {
+    background-color: lightgoldenrodyellow;
+    width: 50vw; /*50% del ancho de la ventana gráfica*/
+}
+
+.unidad-vh {
+    background-color: gray;
+    height: 50vh; /*30% de la altura de la ventana gráfica*/
+}
+
+
+
+

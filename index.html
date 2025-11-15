@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main>
+        <div class="caja">
+            <!-- Este div usa la clase 'caja' definida en styles.css -->
+             <div class="caja-adentro"></div>
+        </div>
+
+        <!-- Listas-->
+         <div>
+            <ul>
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+                <li>Item 5</li>
+            </ul>
+
+            <ol>
+                <li>First</li>
+                <li>Second</li>
+                <li>Third</li>
+                <li>Fourth</li>
+                <li>Fifth</li>
+            </ol>
+
+         </div>
+
+         <!-- Opacidad-->
+         <div>
+            <img 
+                src="https://us.oricon-group.com/upimg/sns/2000/2922/img1200/jjk-EP36%20(1).jpg" 
+                alt="Image with opacity"
+                class="imagen">
+         </div>
+        
+         <!-- Borde-->
+         <div class="caja-borde"></div>
+
+         <!--Selectores -->
+         <div>
+            <h1 id="titulo">Ejemplo de Selectores</h1> <!-- H1 sin clase -->
+            <h2>Ejemplo de Selectores 2</h2>
+            <h3>Ejemplo de Selectores 3</h3>
+            <h1>Ejemplo de Selectores 4</h1>
+            <h1 class="titulo">Ejemplo de Selectores 5</h1> <!-- H1 con clase 'titulo' -->
+            <h1>Ejemplo de Selectores 6</h1>
+            <h1>Ejemplo de Selectores 7</h1>
+            <p>Ejemplo de Selectores 8</p> <!-- Párrafo con clase 'titulo' -->
+            <p>Ejemplo de combinador</p> <!-- Párrafo con clase 'parrafo' -->
+            
+            <section>
+                <p class="parrafo">Ejemplo de combinador dentro de section</p>
+            </section>
+            
+         </div>
+         <p class="parrafo">Ejemplo de combinador</p> 
+
+         <!--Pseudo clase -->
+         <!--Los pseudo-classes se activan cuando un elemento está en un estado específico, como cuando el usuario pasa el cursor sobre él (hover) o cuando un enlace ha sido visitado (visited).-->
+         <!--Para los enlaces: a:link, a:visited, a:hover (pongo el mouse por encima cambia de color), a:active (click)-->
+            <div class="contenedor-pseudoclasses">
+                <a href="https://www.sony.com">Pseudo clase 1</a>
+                <a href="https://www.amazon.com">Pseudo clase 2</a>
+                <a href="https://www.ebay.com">Pseudo clase 3</a>
+                <a href="https://www.google.com">Pseudo clase 4</a>
+            </div>
+
+            <!--Pseudo-clases estructurales-->
+            <div>
+                <ul class="estructural">
+                    <li>Elemento 1</li>
+                    <li>Elemento 2</li>
+                    <li>Elemento 3</li> 
+                    <li>Elemento 4</li>
+                    <li>Elemento 5</li>
+                </ ul>
+            </div>
+
+            <!-- Pseudo-elementos -->
+             <!-- Se utilizan para aplicar estilos a partes específicas de un elemento, como el primer carácter o la primera línea de un párrafo.-->
+            <div>
+                <p class="pseudo-elemento">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta amet distinctio magni ullam molestiae tempore eaque error perferendis, officia incidunt dolorum exercitationem libero autem doloremque, quo nesciunt unde accusantium. Autem?</p>
+            </div>
+
+            <!-- Unidades -->
+            <div class="unidades">
+                <div class="unidad-pixel">Pixel (px)</div>
+                <div class="unidad-em">Em (em)</div>
+                <div class="unidad-rem">Rem (rem)</div>
+                <div class="unidad-vw" >Viewport Width (vw)</div>
+                <div class="unidad-vh" >Viewport Height (vh)</div>
+            </div>
+
+    </main>
+
+</body>
+</html>
